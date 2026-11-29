@@ -53,7 +53,7 @@ const AppContext = createContext<AppContextType | undefined>(undefined);
 
 export function AppProvider({ children }: { children: React.ReactNode }) {
   const [userConfig, setUserConfig] = useState<UserConfig>({
-    name: 'Lucas Guerrero',
+    name: 'Uzenix Dev',
     goalSteps: 10000,
     goalCalories: 2000,
     weight: 75,
